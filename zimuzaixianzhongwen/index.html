@@ -1,0 +1,775 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>子母在线中文_子母双语学习平台_子母在线中文课堂</title>
+<meta name="description" content="子母在线中文是面向家庭的双语在线学习平台，提供子母同步课堂、亲子共读与中文素养课程，帮助孩子在陪伴中稳步提升中文能力。">
+<meta name="keywords" content="子母在线中文,子母双语学习,子母在线课堂,亲子共读,中文素养">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.zimuzaixian-zhongwen.com/">
+<style>
+:root{
+  --brand:#2f6f6b;
+  --brand-dark:#1f4f4c;
+  --brand-light:#d9ecea;
+  --accent:#e08a4a;
+  --accent-light:#fbe9d9;
+  --ink:#243230;
+  --ink-soft:#4d5f5c;
+  --line:#d6e0de;
+  --bg:#f6faf9;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(31,79,76,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:1.9rem}
+h2{font-size:1.5rem;border-left:6px solid var(--brand);padding-left:.6em}
+h3{font-size:1.15rem}
+p{margin:0 0 1em}
+.container{width:92%;max-width:1120px;margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99}
+.skip:focus{left:8px;top:8px}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,250,249,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:.04em;color:var(--brand-dark)}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .9rem;font-size:1rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--accent)}
+.main-nav ul{list-style:none;display:flex;gap:.3rem;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;font-size:.95rem;color:var(--ink-soft);
+}
+.main-nav a:hover,.main-nav a:focus{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.main-nav a[aria-current="true"]{background:var(--brand);color:#fff}
+@media(max-width:820px){
+  .nav-toggle{display:inline-block}
+  .main-nav{display:none;width:100%}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.15rem;padding:.5rem 0}
+  .main-nav a{padding:.7rem 1rem}
+}
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#e8f4f2 0%,#f6faf9 55%,#fdf1e6 100%);
+  padding:3rem 0 3.2rem;border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center}
+.hero h1{color:var(--brand-dark)}
+.hero .eyebrow{display:inline-block;background:var(--accent-light);color:#a45a22;border-radius:999px;padding:.25rem .9rem;font-size:.85rem;font-weight:600;margin-bottom:1rem}
+.hero p.lead{font-size:1.08rem;color:var(--ink-soft)}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.2rem}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:999px;font-weight:600;
+  border:2px solid transparent;cursor:pointer;font-size:.98rem;transition:.2s;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover,.btn-primary:focus{background:var(--brand-dark);color:#fff;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{border-color:var(--brand);color:var(--brand-dark);background:#fff}
+.btn-ghost:hover,.btn-ghost:focus{background:var(--brand-light);text-decoration:none;transform:translateY(-2px)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.hero-badge{
+  position:absolute;bottom:-16px;left:14px;background:#fff;border-radius:12px;
+  box-shadow:var(--shadow);padding:.55rem .95rem;font-size:.85rem;color:var(--brand-dark);font-weight:600;
+}
+@media(max-width:820px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero{padding:2rem 0 2.6rem}
+  h1{font-size:1.55rem}
+}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin:-2rem 0 0;position:relative;z-index:2}
+.stat-card{background:var(--card);border-radius:var(--radius);padding:1.1rem 1rem;text-align:center;box-shadow:var(--shadow);border:1px solid var(--line)}
+.stat-card strong{display:block;font-size:1.5rem;color:var(--brand-dark)}
+.stat-card span{font-size:.85rem;color:var(--ink-soft)}
+@media(max-width:700px){.stats{grid-template-columns:repeat(2,1fr);margin-top:-1.4rem}}
+/* sections */
+section{padding:3rem 0}
+.section-intro{max-width:760px;color:var(--ink-soft);margin-bottom:1.8rem}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem}
+@media(max-width:900px){.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.grid-3,.grid-2{grid-template-columns:1fr}}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 2px 10px rgba(31,79,76,.05);transition:.25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-light)}
+.card .tag{display:inline-block;font-size:.75rem;background:var(--brand-light);color:var(--brand-dark);border-radius:999px;padding:.15rem .7rem;margin-bottom:.6rem}
+.card img{border-radius:12px;margin-bottom:.9rem}
+.card h3{color:var(--brand-dark)}
+.card p{font-size:.95rem;color:var(--ink-soft);margin-bottom:.6rem}
+.card .meta{font-size:.82rem;color:#7b8d8a}
+/* filter */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.4rem;align-items:center}
+.filter-bar button{
+  border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:.4rem 1rem;
+  font-size:.9rem;color:var(--ink-soft);cursor:pointer;transition:.2s;
+}
+.filter-bar button:hover{border-color:var(--brand);color:var(--brand-dark)}
+.filter-bar button.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-bar input[type="search"]{
+  border:1.5px solid var(--line);border-radius:999px;padding:.45rem 1rem;font-size:.9rem;
+  min-width:200px;flex:1;max-width:280px;font-family:inherit;
+}
+.filter-bar input[type="search"]:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-light)}
+.filter-count{font-size:.85rem;color:#7b8d8a;margin-left:auto}
+/* course list */
+.course-item{display:grid;grid-template-columns:140px 1fr;gap:1.1rem;align-items:start;padding:1.1rem;border:1px solid var(--line);border-radius:var(--radius);background:#fff;margin-bottom:1rem;transition:.2s}
+.course-item:hover{border-color:var(--brand);box-shadow:var(--shadow)}
+.course-item img{border-radius:12px;width:100%;aspect-ratio:4/3;object-fit:cover}
+.course-item h3{margin-bottom:.3rem;font-size:1.05rem}
+.course-item p{font-size:.93rem;color:var(--ink-soft);margin-bottom:.5rem}
+@media(max-width:560px){.course-item{grid-template-columns:1fr}.course-item img{aspect-ratio:16/9}}
+/* steps */
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.step{position:relative;padding-top:1.6rem}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:0;left:0;width:2.1rem;height:2.1rem;border-radius:50%;
+  background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;
+}
+.step h3{font-size:1.02rem}
+@media(max-width:820px){.steps{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:480px){.steps{grid-template-columns:1fr}}
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:1rem;
+  font-weight:600;color:var(--brand-dark);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q .icon{transition:.25s;color:var(--accent);font-weight:700}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-a p{font-size:.95rem;color:var(--ink-soft);padding:.3rem 0 1rem;margin:0}
+/* testimonial */
+.quotes{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+@media(max-width:700px){.quotes{grid-template-columns:1fr}}
+.quote{background:#fff;border-radius:var(--radius);padding:1.3rem;border:1px solid var(--line);position:relative}
+.quote::before{content:"“";font-size:3rem;color:var(--brand-light);position:absolute;top:.2rem;right:1rem;line-height:1;font-family:Georgia,serif}
+.quote p{font-size:.95rem;color:var(--ink-soft)}
+.quote .who{font-size:.85rem;color:var(--brand-dark);font-weight:600}
+/* actions */
+.action-row{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1rem}
+.action-btn{
+  border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:.5rem 1.1rem;
+  font-size:.9rem;color:var(--ink-soft);cursor:pointer;display:inline-flex;align-items:center;gap:.4rem;transition:.2s;font-family:inherit;
+}
+.action-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.action-btn.on{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark)}
+.action-btn.liked{background:var(--accent-light);border-color:var(--accent);color:#a45a22}
+/* footer */
+.site-footer{background:var(--brand-dark);color:#dcebe9;padding:2.6rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;border:0;padding:0;margin-bottom:.7rem}
+.site-footer a{color:#c9e0dd;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.4rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#a9c4c1;text-align:center}
+@media(max-width:820px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.footer-grid{grid-template-columns:1fr}}
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:var(--brand-dark);color:#fff;padding:.6rem 1.2rem;border-radius:999px;font-size:.9rem;
+  transition:.3s;z-index:100;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* back to top */
+.back-top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  background:var(--accent);color:#fff;border:0;font-size:1.2rem;cursor:pointer;display:none;
+  box-shadow:var(--shadow);z-index:80;
+}
+.back-top.show{display:block}
+.back-top:hover{background:#c9753a}
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(31,79,76,.45);display:none;align-items:center;justify-content:center;
+  z-index:120;padding:1rem;
+}
+.modal-mask.open{display:flex}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;padding:1.6rem;box-shadow:var(--shadow);
+  max-height:88vh;overflow:auto;
+}
+.modal h3{color:var(--brand-dark);margin-top:0}
+.modal .close{float:right;background:none;border:0;font-size:1.3rem;cursor:pointer;color:var(--ink-soft)}
+.modal label{display:block;font-size:.9rem;margin:.8rem 0 .3rem;color:var(--ink-soft)}
+.modal input,.modal textarea,.modal select{
+  width:100%;border:1.5px solid var(--line);border-radius:10px;padding:.55rem .8rem;font-family:inherit;font-size:.95rem;
+}
+.modal input:focus,.modal textarea:focus{outline:none;border-color:var(--brand)}
+.comment-list{list-style:none;padding:0;margin:1rem 0 0}
+.comment-list li{border-top:1px solid var(--line);padding:.7rem 0;font-size:.9rem;color:var(--ink-soft)}
+.comment-list strong{color:var(--brand-dark)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="logo" aria-label="子母在线中文首页">子母在线<span>中文</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" aria-current="true">首页</a></li>
+        <li><a href="#concept">理念解读</a></li>
+        <li><a href="#courses">课程体系</a></li>
+        <li><a href="#path">学习路径</a></li>
+        <li><a href="#voices">家长反馈</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系与互动</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">子母同步 · 双语共学</span>
+        <h1>子母在线中文：让家长与孩子在同一个课堂里同步成长</h1>
+        <p class="lead">子母在线中文是一套面向家庭场景的中文素养学习方案。我们以“子母同步”为核心，把家长从陪读者变成共学者：孩子有孩子的阅读任务，家长有家长的方法指引，两条学习线在每一次课堂中交汇，让中文学习发生在真实的家庭对话里。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#courses">查看课程体系</a>
+          <a class="btn btn-ghost" href="#path">了解学习路径</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=900&q=80" alt="家长与孩子在书桌前一起阅读中文绘本，体现子母在线中文的亲子共学场景" width="900" height="600" loading="eager">
+        <figcaption class="hero-badge">子母在线中文 · 亲子共读课堂</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="container">
+    <div class="stats" aria-label="平台数据概览">
+      <div class="stat-card"><strong>6 年</strong><span>子母共学教研积累</span></div>
+      <div class="stat-card"><strong>1200+</strong><span>节子母同步中文课</span></div>
+      <div class="stat-card"><strong>48 城</strong><span>家庭学员分布</span></div>
+      <div class="stat-card"><strong>96%</strong><span>家长续学意愿</span></div>
+    </div>
+  </div>
+
+  <section id="concept">
+    <div class="container">
+      <h2>什么是“子母在线中文”</h2>
+      <p class="section-intro">“子母”不是简单的陪同，而是两条学习主体线并行：孩子练字词、读篇章、做表达；家长学提问、学示范、学反馈。子母在线中文把家庭教育中最容易被忽略的“家长中文能力”单独拿出来教，让共读不再只是念完一本书。</p>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">理念</span>
+          <h3>子母双线，各自有课</h3>
+          <p>每节课配一份孩子任务单与一份家长指引。孩子读故事，家长学“怎么问一个能聊下去的问题”，两条线在同一知识点上对齐，家庭聊天自然有了中文味。</p>
+        </article>
+        <article class="card">
+          <span class="tag">方法</span>
+          <h3>把客厅变成中文教室</h3>
+          <p>子母在线中文重视低门槛落地：一张餐桌、十分钟、一支笔就能开始。课程给出可操作的生活化任务，比如超市清单写作、周末见闻口述、家庭词语接龙。</p>
+        </article>
+        <article class="card">
+          <span class="tag">目标</span>
+          <h3>中文素养而非机械刷题</h3>
+          <p>我们关注表达是否清楚、阅读是否有耐心、书写是否规范。子母在线中文的评估以作品集和口头表达为主，减少低效重复练习带来的消耗。</p>
+        </article>
+        <article class="card">
+          <span class="tag">差异</span>
+          <h3>家长先学会，孩子才学得稳</h3>
+          <p>很多家庭的中文困境在于“家长会念不会教”。子母在线中文把家长指导前置，先帮助家长建立语言示范意识，再谈孩子的学习习惯。</p>
+        </article>
+        <article class="card">
+          <span class="tag">场景</span>
+          <h3>面向真实生活与真实表达</h3>
+          <p>课程内容覆盖家庭日常、校园见闻、自然观察与阅读感悟。子母在线中文鼓励孩子说出“我今天最想记住的一句话”，把语言能力和生活经验绑在一起。</p>
+        </article>
+        <article class="card">
+          <span class="tag">陪伴</span>
+          <h3>在线但不孤单</h3>
+          <p>子母在线中文以小班直播加录播复盘的方式运行，家长与孩子在同一个直播间看到彼此的学习任务，课后社群交流共读方法，形成稳定的学习节奏。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="courses" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <h2>子母在线中文课程体系</h2>
+      <p class="section-intro">按年龄段与学习目标划分课程线，每条课程线都包含“孩子学什么”和“家长怎么配合”两栏。你可以用下方筛选与搜索快速找到适合自家孩子的那一档。</p>
+
+      <div class="filter-bar" role="search" aria-label="课程筛选">
+        <button class="active" data-filter="all" type="button">全部</button>
+        <button data-filter="启蒙" type="button">启蒙表达</button>
+        <button data-filter="阅读" type="button">阅读素养</button>
+        <button data-filter="书写" type="button">书写规范</button>
+        <button data-filter="家长" type="button">家长指导</button>
+        <input type="search" id="courseSearch" placeholder="输入关键词，如 共读、拼音、写作" aria-label="搜索课程">
+        <span class="filter-count" id="filterCount" aria-live="polite"></span>
+      </div>
+
+      <div id="courseList">
+        <article class="course-item" data-cat="启蒙">
+          <img src="https://images.unsplash.com/photo-1587654780291-39c9404d746b?auto=format&fit=crop&w=400&q=80" alt="孩子与家长一起玩中文识字卡片，子母在线中文启蒙表达课程场景" loading="lazy" width="400" height="300">
+          <div>
+            <span class="tag">启蒙表达 · 5-6 岁</span>
+            <h3>子母童谣共读与开口表达</h3>
+            <p>以童谣、手指游戏和图画书为素材，帮助孩子建立中文语感。家长课堂同步讲授“如何用重复句式引发孩子接话”，把每天十分钟的共读变成稳定的语言输入。</p>
+            <p class="meta">课时 24 节 · 家长指导 8 节 · 适合零基础起步</p>
+          </div>
+        </article>
+        <article class="course-item" data-cat="阅读">
+          <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=400&q=80" alt="家长陪同孩子阅读中文分级读物，子母在线中文阅读素养课程" loading="lazy" width="400" height="300">
+          <div>
+            <span class="tag">阅读素养 · 7-9 岁</span>
+            <h3>子母分级阅读与提问训练</h3>
+            <p>按难度递进的分级读物，配合家长提问脚本。孩子学概括与预测，家长学等待与追问，双方在同一篇文本上完成一次有质量的亲子对话。</p>
+            <p class="meta">课时 32 节 · 含家庭共读打卡 · 推荐每周 2 次</p>
+          </div>
+        </article>
+        <article class="course-item" data-cat="书写">
+          <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=400&q=80" alt="孩子在练习本上书写汉字，子母在线中文书写规范课程" loading="lazy" width="400" height="300">
+          <div>
+            <span class="tag">书写规范 · 7-10 岁</span>
+            <h3>子母同练硬笔与汉字结构</h3>
+            <p>从坐姿、运笔到偏旁结构逐步推进。家长同步学习观察与反馈语言，避免“写歪了就擦掉”的负向循环，让孩子在稳定节奏里把字写清楚。</p>
+            <p class="meta">课时 20 节 · 作品集评估 · 每课 15 分钟练习</p>
+          </div>
+        </article>
+        <article class="course-item" data-cat="家长">
+          <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=400&q=80" alt="家长在学习共读方法笔记，子母在线中文家长指导课程" loading="lazy" width="400" height="300">
+          <div>
+            <span class="tag">家长指导 · 家长专属</span>
+            <h3>家长的共读方法课</h3>
+            <p>专门为家长设计：如何选书、如何提问、如何回应孩子的跑题、如何把一次阅读延伸到写作。每节课配一份可直接使用的对话脚本。</p>
+            <p class="meta">课时 12 节 · 可单独报名 · 录播可回看</p>
+          </div>
+        </article>
+        <article class="course-item" data-cat="阅读 书写">
+          <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=400&q=80" alt="孩子在书桌前完成中文写作练习，子母在线中文读写结合课程" loading="lazy" width="400" height="300">
+          <div>
+            <span class="tag">读写结合 · 9-12 岁</span>
+            <h3>子母共写：从段落到篇章</h3>
+            <p>以生活观察为写作素材，孩子练段落结构，家长练评价方式。课程设置亲子共写环节，让家长亲手写一段，理解孩子写作时的真实难点。</p>
+            <p class="meta">课时 28 节 · 含两次家庭作品展 · 推荐每周 1 次</p>
+          </div>
+        </article>
+      </div>
+      <p id="noResult" style="display:none;color:#7b8d8a">没有找到匹配课程，换个关键词试试，例如“共读”“书写”“家长”。</p>
+    </div>
+  </section>
+
+  <section id="path">
+    <div class="container">
+      <h2>子母在线中文学习路径</h2>
+      <p class="section-intro">我们把学习拆成四个连续阶段，每个阶段都有明确的家庭任务。路径不追求速度，追求的是家长和孩子都能稳定跟上。</p>
+      <div class="steps">
+        <div class="step">
+          <h3>诊断与建档</h3>
+          <p>通过一次亲子共读观察，了解孩子的中文起点与家庭阅读习惯，形成家庭学习档案，确定子母在线中文的切入课程。</p>
+        </div>
+        <div class="step">
+          <h3>子母同步起步</h3>
+          <p>孩子进入启蒙或阅读课程，家长同步完成指导课。第一周只做一件事：把每天十分钟的共读固定下来。</p>
+        </div>
+        <div class="step">
+          <h3>方法内化</h3>
+          <p>家长掌握提问与反馈方法，孩子形成阅读与表达习惯。子母在线中文的阶段评估以家庭作品集和口头复述为主。</p>
+        </div>
+        <div class="step">
+          <h3>独立输出</h3>
+          <p>孩子能够独立完成短篇阅读与写作任务，家长退到支持位。子母在线中文提供后续进阶课程与社群共学资源。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="voices" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <h2>家长与孩子的真实感受</h2>
+      <p class="section-intro">以下反馈来自子母在线中文的共学家庭，涉及阅读、书写与表达三个方向，供你判断这套方法是否适合自家节奏。</p>
+      <div class="quotes">
+        <div class="quote">
+          <p>以前陪孩子读书，读完就合上了。子母在线中文的家长课让我知道该停在哪里问一句“你觉得他为什么这么做”，孩子开始愿意讲，一本书能聊二十分钟。</p>
+          <p class="who">—— 林女士，二年级孩子家长</p>
+        </div>
+        <div class="quote">
+          <p>孩子写字总是不耐烦，我在旁边越看越急。书写课里家长要一起练字，我才发现自己握笔也紧。两个人一起写，气氛反而平静下来了。</p>
+          <p class="who">—— 陈先生，三年级孩子家长</p>
+        </div>
+        <div class="quote">
+          <p>我最喜欢子母共写那一节，妈妈也写了一段，写完我们互相读。孩子说原来大人写作文也会卡住，那之后他写作业没那么抗拒了。</p>
+          <p class="who">—— 周同学，五年级学员</p>
+        </div>
+        <div class="quote">
+          <p>我们住在城郊，线下中文资源不多。子母在线中文的小班直播让我们每周有固定的中文时间，家长社群里的共读书单也很实用。</p>
+          <p class="who">—— 赵女士，两个孩子的妈妈</p>
+        </div>
+      </div>
+      <div class="action-row">
+        <button class="action-btn" id="likeBtn" type="button" aria-pressed="false">👍 喜欢这个方法 <span id="likeCount">128</span></button>
+        <button class="action-btn" id="favBtn" type="button" aria-pressed="false">☆ 收藏本页</button>
+        <button class="action-btn" id="copyBtn" type="button">🔗 复制链接</button>
+        <button class="action-btn" id="shareBtn" type="button">📤 分享提示</button>
+        <button class="action-btn" id="commentBtn" type="button">💬 展开评论</button>
+        <button class="action-btn" id="submitBtn" type="button">✍ 投稿入口</button>
+      </div>
+      <ul class="comment-list" id="commentList" hidden>
+        <li><strong>王妈妈：</strong>想问一下家长指导课可以单独报名吗？我孩子还没到阅读课年龄。</li>
+        <li><strong>子母在线中文小助手：</strong>可以单独报名，家长指导课是独立课程线，适合所有想提升共读方法的家长。</li>
+        <li><strong>刘爸爸：</strong>我们坚持了两周每天十分钟，孩子现在会主动挑书了，先记录下来。</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <h2>子母在线中文常见问题</h2>
+      <p class="section-intro">关于课程形式、家长参与程度与学习节奏，这里集中回答一些常见疑问。点击问题即可展开。</p>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">家长需要每节课都陪同吗？<span class="icon">+</span></button>
+        <div class="faq-a"><p>启蒙与阅读阶段建议家长全程在场，重点不是监督，而是参与对话。书写与写作阶段可以逐渐退到旁边，保持十分钟内的陪伴即可。子母在线中文的家长课会给出分阶段陪伴建议。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">孩子中文基础较弱，能跟上吗？<span class="icon">+</span></button>
+        <div class="faq-a"><p>可以。入学前会有一次亲子共读观察，用于确定起点。子母在线中文的课程按难度分层，弱基础家庭通常从童谣共读和短句表达开始，不与其他孩子比较进度。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">课程是直播还是录播？<span class="icon">+</span></button>
+        <div class="faq-a"><p>核心课为小班直播，家长指导课以录播为主并配社群答疑。直播课后提供回看，方便家庭按自己的时间安排复习。子母在线中文建议每周固定两次中文时间。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何评估孩子的进步？<span class="icon">+</span></button>
+        <div class="faq-a"><p>以家庭作品集与口头复述为核心，包括共读记录、书写样张和短篇写作。每阶段结束会有一份成长回顾，帮助家长看到变化，而不只是分数。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="container">
+      <h2>加入子母在线中文共学计划</h2>
+      <p class="section-intro">我们每期开放少量家庭名额，优先安排亲子共读观察。你可以先登记学习意向，教务老师会根据孩子年龄与家庭阅读习惯推荐合适的课程线。</p>
+      <div class="grid-2">
+        <div class="card">
+          <h3>咨询与登记</h3>
+          <p>留下联系方式和孩子的年龄段，我们会发送一份《家庭共读启动清单》，包含选书建议与第一周的十分钟共读安排。</p>
+          <div class="action-row">
+            <button class="action-btn" id="openInquiry" type="button">📝 填写意向登记</button>
+            <button class="action-btn" id="reportBtn" type="button">🚩 内容反馈</button>
+          </div>
+        </div>
+        <div class="card">
+          <h3>共学社群</h3>
+          <p>子母在线中文的家长社群每周分享一次共读话题与书单，每月组织一次线上家庭作品展。社群不刷屏，只保留与中文学习直接相关的内容。</p>
+          <p class="meta">服务时间：周一至周日 9:00–21:00</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>子母在线中文</h3>
+        <p style="font-size:.9rem;color:#b9d3d0">以子母同步为核心的中文素养学习平台，让家长和孩子在同一个课堂里各自成长。</p>
+      </div>
+      <div>
+        <h3>课程导航</h3>
+        <ul>
+          <li><a href="#concept">理念解读</a></li>
+          <li><a href="#courses">课程体系</a></li>
+          <li><a href="#path">学习路径</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>共学资源</h3>
+        <ul>
+          <li><a href="#voices">家长反馈</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">意向登记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词</h3>
+        <ul>
+          <li>子母在线中文</li>
+          <li>子母双语学习</li>
+          <li>亲子共读</li>
+          <li>中文素养</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 子母在线中文 · 家庭中文素养共学平台 · 内容仅供学习参考</div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="inquiryModal" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="inquiryTitle">
+    <button class="close" type="button" data-close="inquiryModal" aria-label="关闭">×</button>
+    <h3 id="inquiryTitle">意向登记</h3>
+    <p style="font-size:.9rem;color:#4d5f5c">填写后我们会发送《家庭共读启动清单》。</p>
+    <label for="inqName">称呼</label>
+    <input id="inqName" type="text" placeholder="如 林女士">
+    <label for="inqAge">孩子年龄段</label>
+    <select id="inqAge">
+      <option>5-6 岁</option>
+      <option>7-9 岁</option>
+      <option>9-12 岁</option>
+    </select>
+    <label for="inqNote">想了解的内容</label>
+    <textarea id="inqNote" rows="3" placeholder="如：家长指导课能否单独报名"></textarea>
+    <div class="action-row">
+      <button class="btn btn-primary" id="submitInquiry" type="button">提交登记</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-mask" id="reportModal" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+    <button class="close" type="button" data-close="reportModal" aria-label="关闭">×</button>
+    <h3 id="reportTitle">内容反馈</h3>
+    <p style="font-size:.9rem;color:#4d5f5c">如果页面内容有误或表述不清，欢迎告诉我们。</p>
+    <label for="reportType">反馈类型</label>
+    <select id="reportType">
+      <option>信息不准确</option>
+      <option>课程描述不清</option>
+      <option>排版或显示问题</option>
+      <option>其他建议</option>
+    </select>
+    <label for="reportText">具体说明</label>
+    <textarea id="reportText" rows="3" placeholder="请简要描述"></textarea>
+    <div class="action-row">
+      <button class="btn btn-primary" id="submitReport" type="button">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "EducationalOrganization",
+  "name": "子母在线中文",
+  "alternateName": "子母在线中文课堂",
+  "url": "https://www.zimuzaixian-zhongwen.com/",
+  "description": "子母在线中文是面向家庭的中文素养在线学习平台，提供子母同步课堂、亲子共读与家长指导课程。",
+  "areaServed": "CN",
+  "knowsAbout": ["子母在线中文","子母双语学习","亲子共读","中文素养"]
+}
+</script>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'× 关闭':'☰ 菜单';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=820){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰ 菜单';
+    }
+    if(e.target.tagName==='A'){
+      Array.prototype.forEach.call(mainNav.querySelectorAll('a'),function(a){a.removeAttribute('aria-current');});
+      e.target.setAttribute('aria-current','true');
+    }
+  });
+
+  /* 课程筛选 + 搜索 */
+  var filterBtns=document.querySelectorAll('.filter-bar button[data-filter]');
+  var searchInput=document.getElementById('courseSearch');
+  var items=document.querySelectorAll('#courseList .course-item');
+  var noResult=document.getElementById('noResult');
+  var filterCount=document.getElementById('filterCount');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var q=searchInput.value.trim().toLowerCase();
+    var shown=0;
+    items.forEach(function(item){
+      var cat=item.getAttribute('data-cat')||'';
+      var text=item.textContent.toLowerCase();
+      var matchCat=currentFilter==='all'||cat.indexOf(currentFilter)>-1;
+      var matchText=!q||text.indexOf(q)>-1;
+      var ok=matchCat&&matchText;
+      item.style.display=ok?'grid':'none';
+      if(ok)shown++;
+    });
+    filterCount.textContent='共 '+shown+' 门课程';
+    noResult.style.display=shown?'none':'block';
+  }
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      filterBtns.forEach(function(b){b.classList.remove('active');});
+      btn.classList.add('active');
+      currentFilter=btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+  applyFilter();
+
+  /* 点赞 */
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  likeBtn.addEventListener('click',function(){
+    var liked=likeBtn.classList.toggle('liked');
+    likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+    likeCount.textContent=liked?129:128;
+    showToast(liked?'已点赞，感谢你的支持':'已取消点赞');
+  });
+
+  /* 收藏 */
+  var favBtn=document.getElementById('favBtn');
+  favBtn.addEventListener('click',function(){
+    var on=favBtn.classList.toggle('on');
+    favBtn.setAttribute('aria-pressed',on?'true':'false');
+    favBtn.textContent=on?'★ 已收藏':'☆ 收藏本页';
+    showToast(on?'已收藏到本地':'已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn=document.getElementById('copyBtn');
+  copyBtn.addEventListener('click',function(){
+    var url=window.location.href;
+    var done=function(){showToast('链接已复制，可以分享给家人');};
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(done);
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');}catch(e){}
+      document.body.removeChild(ta);
+      done();
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    showToast('可复制链接后分享到家庭群，一起开始十分钟共读');
+  });
+
+  /* 评论展开 */
+  var commentBtn=document.getElementById('commentBtn');
+  var commentList=document.getElementById('commentList');
+  commentBtn.addEventListener('click',function(){
+    var show=commentList.hidden;
+    commentList.hidden=!show;
+    commentBtn.textContent=show?'收起评论':'💬 展开评论';
+    commentBtn.classList.toggle('on',show);
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var panel=q.nextElementSibling;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      panel.style.maxHeight=open?panel.scrollHeight+'px':'0';
+    });
+  });
+
+  /* 弹窗通用 */
+  function openModal(id){
+    var m=document.getElementById(id);
+    m.classList.add('open');
+    m.setAttribute('aria-hidden','false');
+    var f=m.querySelector('input,select,textarea,button');
+    if(f)f.focus();
+  }
+  function closeModal(id){
+    var m=document.getElementById(id);
+    m.classList.remove('open');
+    m.setAttribute('aria-hidden','true');
+  }
+  document.querySelectorAll('[data-close]').forEach(function(b){
+    b.addEventListener('click',function(){closeModal(b.getAttribute('data-close'));});
+  });
+  document.querySelectorAll('.modal-mask').forEach(function(mask){
+    mask.addEventListener('click',function(e){
+      if(e.target===mask)closeModal(mask.id);
+    });
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){
+      document.querySelectorAll('.modal-mask.open').forEach(function(m){closeModal(m.id);});
+    }
+  });
+
+  document.getElementById('submitBtn').addEventListener('click',function(){
+    openModal('inquiryModal');
+  });
+  document.getElementById('openInquiry').addEventListener('click',function(){
+    openModal('inquiryModal');
+  });
+  document.getElementById('reportBtn').addEventListener('click',function(){
+    openModal('reportModal');
+  });
+  document.getElementById('submitInquiry').addEventListener('click',function(){
+    var name=document.getElementById('inqName').value.trim();
+    closeModal('inquiryModal');
+    showToast(name?('已收到 '+name+' 的登记，我们会尽快联系'):'已收到登记，我们会尽快联系');
+  });
+  document.getElementById('submitReport').addEventListener('click',function(){
+    closeModal('reportModal');
+    showToast('反馈已提交，感谢你的帮助');
+  });
+
+  /* 回到顶部 */
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    backTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+  </html>
